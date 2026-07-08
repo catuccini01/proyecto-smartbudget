@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>SmartBudget</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg justify-content-between">
+            <div class="container w-100">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText">
+
+                </button>
+
+                <div class="nav-menu">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#hero">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Funciones</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#stadistic">Estadísticas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#testimonials">Opiniones</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#faqs">FAQs</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <a href="#hero" class="navbar-brand">
+                    <img src="assets/img/logo-smartBudget.png" alt="logo smartbudget">
+
+                </a>
+
+                <a href="#cta" class="btn-circle d-flex align-items-center">
+                    <i class="fa-solid fa-download"></i>
+                    <span class="d-lg-block d-md-block d-sm-none">Descargar</span>
+                </a>
+            </div>
+        </nav>
+        <!-- Se queda abierto aunque se seleccione la sección. Solo puedo ocultarlo con js, de lo que yo entiendo, pero ya que no estamos ocupando js, no quiero meter más mano que eso :D -->
+        <div class="collapse container" id="navbarText">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#hero">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#features">Funciones</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#stadistic">Estadísticas</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#testimonials">Opiniones</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#faqs">FAQs</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </header>
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center hero-firstText">
+                            <span class="badge btn-badge">Nuevo</span>
+                            <h6>APLICACIÓN DE FINANZAS PERSONALES</h6>
+                        </div>
+
+                        <h1>Tu dinero,<br> bajo control</h1>
+                        <p>
+                            Olvídate de las hojas de cálculo y toma decisiones con <br> confianza. Registra tus
+                            ingresos,
+                            controla
+                            tus gastos <br> y alcanza tus metas desde una sola aplicación.
+                        </p>
+                        <div class="d-image">
+                            <a href=""><img src="assets/img/btn-downloadAppstore.png" alt=""></a>
+                            <a href=""><img src="assets/img/btn-downloadPlaystore.png" alt=""></a>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i>
+                            <p>4.9/5 en App Store • Más de 150.000 usuarios</p>
+                        </div>
+                    </div>
+
+
+
+
+                    <div class="col-md-6 hero-img d-lg-block d-md-block d-sm-none">
+                        <img src="assets/img/mockup-smartbudget-1.png" alt="">
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        Con la confianza de miles de usuarios y organizaciones que promueven una mejor educación
+                        financiera.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="container">
+                <h5>CARACTERÍSTICAS</h5>
+                <h2>Todo lo que necesitas para <br> administrar tus finanzas</h2>
+                <p>Herramientas simples para registrar movimientos, <br> visualizar estadísticas y mantener el control
+                    de tu
+                    dinero todos los días.</p>
+
+
+                <div class="row justify-content-center gap-4">
+                    <div class="card col-md-4 feature-card">
+                        <div class="card-body">
+                            <div class="btn-icon mb-3">
+                                <i class="fa-solid fa-user-check"></i>
+                            </div>
+                            <h5 class="card-title">Registro rápido</h5>
+                            <p class="card-text">Registra ingresos y gastos en segundos desde cualquier dispositivo.
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="card col-md-4 feature-card">
+                        <div class="card-body">
+                            <div class="btn-icon mb-3">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <h5 class="card-title">Presupuestos inteligentes</h5>
+                            <p class="card-text">Organiza tu dinero por categorías y evita gastar más de lo planificado.
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="card col-md-4 feature-card">
+                        <div class="card-body">
+                            <div class="btn-icon mb-3">
+                                <i class="fa-solid fa-chart-pie"></i>
+                            </div>
+                            <h5 class="card-title">Reportes visuales</h5>
+                            <p class="card-text">Analiza tu comportamiento financiero mediante gráficos fáciles de
+                                entender.
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="card col-md-4 feature-card">
+                        <div class="card-body">
+                            <div class="btn-icon mb-3">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <h5 class="card-title">Metas de ahorro</h5>
+                            <p class="card-text">Crea objetivos y sigue tu progreso paso a paso.
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="card col-md-4 feature-card">
+                        <div class="card-body">
+                            <div class="btn-icon mb-3">
+                                <i class="fa-solid fa-lock"></i>
+                            </div>
+                            <h5 class="card-title">Información segura</h5>
+                            <p class="card-text">Tus datos permanecen protegidos mediante conexiones seguras.
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="card col-md-4 feature-card">
+                        <div class="card-body">
+                            <div class="btn-icon mb-3">
+                                <i class="fa-solid fa-mobile-button"></i>
+                            </div>
+                            <h5 class="card-title">Disponible donde estés</h5>
+                            <p class="card-text">Accede a tu información desde tu computador o dispositivo móvil.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stadistic">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-5 d-lg-block d-m-block d-sm-none">
+                        <img width="600" src="assets/img/mockup-smartbudget-2.png" alt="">
+                    </div>
+                    <div class="col-md-7">
+                        <h2>Miles de personas ya <br> organizan sus finanzas <br>con SmartBudget</h2>
+                        <div class="row gap-4 justify-content-center">
+                            <div class="card col-md-6 stadistic-card">
+                                <div class="card-body">
+                                    <h5 class="card-title">150.000+</h5>
+
+                                    <p class="card-text">Usuarios registrados</p>
+
+                                </div>
+                            </div>
+                            <div class="card col-md-6 stadistic-card">
+                                <div class="card-body">
+                                    <h5 class="card-title">$250 M</h5>
+                                    <p class="card-text">Movimientos registrados /mes</p>
+                                </div>
+                            </div>
+                            <div class="card col-md-6 stadistic-card">
+                                <div class="card-body">
+                                    <h5 class="card-title">98%</h5>
+                                    <p class="card-text">Usuarios satisfechos</p>
+                                </div>
+                            </div>
+                            <div class="card col-md-6 stadistic-card">
+                                <div class="card-body">
+                                    <h5 class="card-title d-flex align-items-center justify-content-center gap-2">4.9 <i
+                                            class="fa-solid fa-star"></i></h5>
+                                    <p class="card-text">Calificación promedio</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="container">
+                <h5>OPINIONES</h5>
+                <h2>Lo que dicen nuestros usuarios</h2>
+                <p>Descubre cómo SmartBudget ha ayudado a miles <br class="d-sm-block d-md-none d-lg-none"> de personas
+                    a administrar mejor <br class="d-lg-block d-md-block d-sm-none"> su dinero y
+                    alcanzar sus
+                    objetivos financieros</p>
+                <div>
+                    <div class="carousels-wrapper">
+                        <!-- <div class="divider">
+                            <span>Tech Stack</span>
+                        </div> -->
+
+                        <div class="carousel-top">
+                            <div class="track">
+                                <div class="item">
+                                    <img src="assets/img/testimony-01.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-02.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-03.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-04.png" alt="">
+                                </div>
+
+                                <!-- Items duplicados -->
+                                <div class="item">
+                                    <img src="assets/img/testimony-01.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-02.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-03.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-04.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="carousel-bottom">
+                            <div class="track">
+
+                                <div class="item">
+                                    <img src="assets/img/testimony-05.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-06.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-07.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-08.png" alt="">
+                                </div>
+
+                                <!-- Items duplicados -->
+
+                                <div class="item">
+                                    <img src="assets/img/testimony-05.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-06.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-07.png" alt="">
+                                </div>
+                                <div class="item">
+                                    <img src="assets/img/testimony-08.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs">
+            <div class="container">
+                <h5>FAQS</h5>
+                <h2>Preguntas frecuentes</h2>
+                <p>Respondemos las dudas más comunes para que puedas comenzar a usar SmartBudget con confianza.</p>
+                <div class="row gap-sm-3 gap-md-4 gap-lg-2 justify-content-center">
+                    <div class="accordion col-md-6 mb-md-3 mb-lg-1" id="accordion-1">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    ¿SmartBudget es gratuito?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordion-1">
+                                <div class="accordion-body">
+                                    <p>Sí. Puedes comenzar gratuitamente y acceder a las funciones esenciales desde el
+                                        primer día.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion col-md-6 mb-md-3 mb-lg-1" id="accordion-2">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="true" aria-controls="collapseTwo">
+                                    ¿Necesito conocimientos financieros?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordion-2">
+                                <div class="accordion-body">
+                                    <p>No. La aplicación fue diseñada para ser fácil de usar para cualquier persona.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion col-md-6 mb-md-3 mb-lg-1" id="accordion-3">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+                                    ¿Mis datos están seguros?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordion-3">
+                                <div class="accordion-body">
+                                    <p>Sí. Utilizamos conexiones seguras para proteger toda tu información.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion col-md-6 mb-md-3 mb-lg-1" id="accordion-4">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseFour">
+                                    ¿Puedo crear metas de ahorro?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordion-4">
+                                <div class="accordion-body">
+                                    <p>Sí. Puedes definir diferentes objetivos y monitorear tu progreso en tiempo real.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion col-md-6 mb-md-3 mb-lg-1" id="accordion-5">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFive" aria-expanded="true" aria-controls="collapseFive">
+                                    ¿Está disponible para iPhone y Android?
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordion-5">
+                                <div class="accordion-body">
+                                    <p>Sí. SmartBudget está disponible para ambos sistemas operativos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion col-md-6 mb-md-3 mb-lg-1" id="accordion-6">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSix" aria-expanded="true" aria-controls="collapseSix">
+                                    ¿Puedo exportar mis datos?
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordion-6">
+                                <div class="accordion-body">
+                                    <p>Sí. Puedes descargar reportes para revisar tu información cuando lo necesites.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta">
+            <div class="container">
+                <h5>¡OBTÉNLA YA!</h5>
+                <h2>Empieza hoy a tomar el <br> control de tus finanzas</h2>
+                <p>Descarga SmartBudget gratis y organiza tu dinero desde cualquier lugar. <br
+                        class="d-sm-none d-md-block d-lg-block">
+                    Disponible para iOS y Android</p>
+                <div class="d-flex gap-3 justify-content-center">
+                    <a href="#"><img src="assets/img/btn-downloadAppstore.png" alt=""></a>
+                    <a href=""><img src="assets/img/btn-downloadPlaystore.png" alt=""></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row text-md-start text-sm-center">
+                <div class="col-md-12 col-lg-3">
+                    <img class="footer-logo" src="assets/img/logo-smartBudget.png" alt="logo smartbudget">
+                    <p>+1 (1234) 567-89-01</p>
+                    <p>contact@smartbudget.cl</p>
+                </div>
+                <div class="col-md-12 col-lg-6">
+                    <h3>Links rápidos</h3>
+                    <div class="row">
+
+                        <ul class="col-md-12 col-lg-6">
+                            <li><a href="">Características</a></li>
+                            <li><a href="">Opiniones</a></li>
+                            <li><a href="">FAQs</a></li>
+
+                        </ul>
+                        <ul class="col-md-12 col-lg-6">
+                            <li><a href="">Playstore</a></li>
+                            <li><a href="">Appstore</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-12 col-lg-3">
+                    <h3>Suscríbete</h3>
+                    <div class="input-group mb-3">
+                        <input id="subscribe" type="text" class="form-control" placeholder="Manténte actualizado"
+                            aria-label="Manténte actualizado" aria-describedby="button-subscribe">
+                        <button class="btn-subscribe" type="button" id="button-subscribe"><i
+                                class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row second-footer justify-content-center align-items-center text-center">
+                <div class="col-md-12 col-lg-4 rrss">
+                    <a href=""> <i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href=""> <i class="fa-brands fa-facebook-f"></i></a>
+                    <a href=""> <i class="fa-brands fa-x-twitter"></i></a>
+                    <a href=""> <i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <div class="col-md-12 col-lg-3 text-center">
+                    <p>© 2026 Catalina Pérez</p>
+                </div>
+                <div class="col-md-12 col-lg-5">
+                    <div class="footer-about d-flex">
+                        <a href="#">Sobre Nosotros <span class="me-1">|</span> </a>
+                        <a href="#">Políticas de Privacidad <span class="me-1">|</span> </a>
+                        <a href="#">Términos y Condiciones</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/fafb2ed4c8.js" crossorigin="anonymous"></script>
+</body>
+
+</html>

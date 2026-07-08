@@ -1,0 +1,344 @@
+@use '../abstracts/variables' as var;
+@use '../abstracts/mixins' as mix;
+
+#hero {
+    background-color: var.$primary-color;
+    color: #fff;
+    padding-top: 3rem;
+    position: relative;
+
+    h1 {
+        font-size: 90px;
+        line-height: 90px;
+        margin-block: 20px;
+        font-weight: 700;
+    }
+
+    img {
+        margin-block: 20px;
+        margin-right: 10px;
+
+    }
+
+    .d-image {
+        img {
+            transition: .2s ease-out;
+
+            &:hover {
+                scale: 1.08;
+                transition: .2s ease-out;
+                filter: drop-shadow(0 1px 4px #ffffff80);
+            }
+        }
+
+    }
+
+    .hero-img {
+        img {
+            @include mix.img-fit(600px, auto);
+        }
+    }
+
+    .card {
+        background-color: var.$primary-color;
+        transform: translateY(28px);
+        text-transform: uppercase;
+        text-align: center;
+        border: 1px solid #fff;
+        color: #fff;
+        padding-block: 10px;
+        border-radius: 15px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    @include mix.responsive(desktop) {
+        .card {
+            font-size: 16px;
+        }
+    }
+
+    @include mix.responsive(tablet) {
+
+        padding-top: 9%;
+
+        h6 {
+            font-size: 12px
+        }
+
+        h1 {
+            font-size: 52px;
+            margin-block: 8px;
+            line-height: 65px;
+        }
+
+        p {
+            font-size: 12px
+        }
+
+        .card {
+            font-size: 14px;
+        }
+
+        img {
+            margin-right: 0;
+        }
+
+    }
+
+    @include mix.responsive(mobile) {
+        padding-top: 5rem;
+
+        h1 {
+            font-size: 72px;
+            margin-block: 19px;
+            line-height: 89px;
+        }
+
+        h6,
+        p {
+            font-size: 16px;
+        }
+    }
+
+}
+
+#features {
+    padding-block: 5%;
+    text-align: center;
+
+    p {
+        margin-block: 20px 30px;
+    }
+
+    .card {
+        .card-title {
+            font-size: 20px;
+            font-weight: 600;
+        }
+    }
+
+    @include mix.responsive(desktop) {
+        .feature-card {
+            max-width: 22rem;
+        }
+    }
+
+    @include mix.responsive(tablet) {
+        .feature-card {
+            max-width: 21rem;
+            width: 100%;
+        }
+    }
+
+    @include mix.responsive(mobile) {
+        padding-block: 10%;
+
+        .feature-card {
+            max-width: none;
+            width: 100%;
+        }
+    }
+}
+
+#stadistic {
+
+
+    background-color: var.$primary-color;
+
+    h2 {
+        color: #fff;
+        margin-bottom: 20px;
+    }
+
+    h5 {
+        font-size: 60px;
+    }
+
+    img {
+        @include mix.img-fit(auto, auto)
+    }
+
+    i {
+        font-size: 40px;
+    }
+
+    p {
+        font-weight: 400;
+    }
+
+    @include mix.responsive(desktop) {
+        padding-block: 8%;
+
+        .stadistic-card {
+            max-width: 18rem;
+
+            h5,
+            i {
+                font-size: 40px;
+            }
+        }
+
+    }
+
+    @include mix.responsive(tablet) {
+        padding-block: 5%;
+
+        .stadistic-card {
+            max-width: 12rem;
+
+            h5,
+            i {
+                font-size: 28px;
+            }
+
+            p {
+                font-weight: 300;
+                font-size: 13px;
+
+            }
+
+            img {
+                object-fit: cover;
+                width: 100%;
+                height: 100%;
+                max-width: unset;
+                max-height: 455px;
+            }
+        }
+
+    }
+
+    @include mix.responsive(mobile) {
+
+        padding-block: 10%;
+        background:
+            linear-gradient(#102542da,
+                #102542f6),
+            url('../img/mockup-smartbudget-2.png') center / cover no-repeat;
+
+        background-color: var.$primary-color;
+    }
+
+
+}
+
+#testimonials {
+    background-color: var.$light-color;
+    padding-block: 5%;
+    text-align: center;
+
+    p {
+        margin-block: 20px;
+    }
+
+    .carousel-top {
+        @include mix.infinite-carousel();
+    }
+
+    .carousel-bottom {
+        @include mix.infinite-carousel(true)
+    }
+}
+
+#faqs {
+    padding-block: 5%;
+    text-align: center;
+
+    p {
+        padding-block: 20px;
+    }
+
+    .accordion {
+        --bs-accordion-border-color: none;
+        box-shadow: 0px 0px 8px #00000020;
+        max-width: 38rem;
+        border-radius: 10px;
+
+        .accordion-header {
+            border-radius: 10px;
+        }
+
+        .accordion-button {
+            border-radius: 6px;
+            padding: 30px;
+
+            &::after {
+                background-image: none;
+                content: '\f0fe';
+                font: var(--fa-font-solid);
+                font-size: 20px;
+                color: var.$secondary-color;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: transform .3s ease;
+            }
+
+            &:focus {
+                box-shadow: none !important;
+            }
+
+            &:not(.collapsed) {
+                background-color: #fff;
+
+                &::after {
+                    content: '\f146'; //
+                    transform: rotate(180deg);
+                    color: var.$primary-color;
+                }
+            }
+        }
+    }
+
+    @include mix.responsive(desktop) {
+        .accordion {
+            max-width: 28rem;
+           
+        }
+    }
+
+    @include mix.responsive(tablet) {
+        .accordion {
+            max-width: 21rem;
+        }
+    }
+
+    @include mix.responsive(mobile) {
+        .accordion {
+            max-width: none;
+        }
+    }
+}
+
+#cta {
+    padding-block: 5%;
+    text-align: center;
+    background-color: var.$secondary-color;
+    color: #fff;
+
+    h2,
+    h5 {
+        color: #fff;
+    }
+
+    p {
+        margin-block: 20px;
+    }
+
+    img {
+        transition: .2s ease-out;
+
+        &:hover {
+            scale: 1.08;
+            transition: .2s ease-out;
+            filter: drop-shadow(0 1px 4px #ffffff80);
+        }
+    }
+
+    @include mix.responsive(mobile) {
+        padding-block: 15%;
+    }
+
+
+}

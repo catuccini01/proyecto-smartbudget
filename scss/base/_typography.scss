@@ -1,0 +1,27 @@
+@use '../abstracts/variables' as var;
+
+@use '../abstracts/mixins' as mix;
+
+body {
+    font-family: "Poppins", sans-serif;
+
+    h5 {
+        font-size: 16px;
+        color: var.$secondary-color;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 40px;
+        color: #000;
+        text-align: center;
+
+
+    }
+
+    @include mix.responsive(tablet) {
+        h2 {
+            font-size: 24px;
+        }
+    }
+}

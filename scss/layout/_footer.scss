@@ -1,0 +1,170 @@
+@use '../abstracts/variables' as var;
+@use '../abstracts/mixins' as mix;
+@use 'sass:color';
+
+footer {
+    background-color: var.$primary-color;
+    color: #fff;
+    padding-block: 5%;
+
+    h3 {
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 16px;
+        margin-bottom: 15px;
+        font-weight: 200;
+
+    }
+
+    li {
+        list-style: none;
+        margin-bottom: 15px;
+
+    }
+
+    a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 200;
+        transition: .5s ease-in-out;
+
+        &:hover {
+            color: color.adjust(rgb(213, 235, 255));
+            text-decoration: underline;
+            transition: .5s ease-in-out;
+        }
+    }
+
+    .input-group {
+        input#subscribe {
+            &::placeholder {
+                color: #bababa;
+            }
+        }
+    }
+
+    .footer-logo {
+        margin-bottom: 15px;
+    }
+
+    .second-footer {
+        margin-top: 20px;
+
+        .rrss {
+            display: flex;
+            column-gap: 20px;
+
+            a {
+                border: 1px solid #fff;
+                padding: 5px 9px;
+                border-radius: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                &:hover {
+                    text-decoration: none;
+                }
+            }
+        }
+
+        a,
+        p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+    }
+
+    @include mix.responsive(desktop) {
+        .second-footer{
+            .rrss{
+                a{
+                  padding: 11px 10px;  
+                }
+            }
+        }
+    }
+
+    @include mix.responsive(tablet) {
+        h3 {
+
+            margin-bottom: 8px;
+        }
+
+        ul {
+            margin-bottom: 0;
+
+            li {
+                margin-bottom: 3px;
+            }
+        }
+
+        a {
+            font-size: 13px;
+        }
+
+        p {
+            font-size: 13px;
+            margin-bottom: 3px;
+        }
+
+        .footer-logo {
+            max-width: 150px;
+            width: 100%;
+        }
+
+        .input-group {
+            /*  font-size: 10px; */
+
+            input#subscribe {
+                font-size: 12px;
+
+                &::placeholder {
+                    color: #bababa;
+                }
+            }
+        }
+
+
+
+        .second-footer {
+            p {
+                font-size: 12px;
+            }
+
+            .rrss {
+                justify-content: center;
+                margin-bottom: 10px;
+
+                a {
+                    padding: 8px 7px;
+
+                }
+            }
+
+            .footer-about {
+                justify-content: center;
+
+                a {
+                    font-size: 11px;
+                }
+            }
+
+        }
+    }
+
+    @include mix.responsive(mobile) {
+
+        h3 {
+            font-size: 18px;
+            margin-top: 15px;
+        }
+
+        .input-group {
+            width: 60%;
+            margin: 0 auto;
+        }
+    }
+}
